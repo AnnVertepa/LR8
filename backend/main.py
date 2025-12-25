@@ -3,10 +3,9 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.future import select
 from sqlalchemy import delete
 from datetime import datetime
-import asyncio
 
 # Импортируем наши модули
-from database import engine, get_db, Base
+from beauty_salon.backend.database import engine, get_db, Base
 from models import Appointment
 from schemas import AppointmentCreate, AppointmentUpdate, AppointmentResponse
 

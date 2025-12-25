@@ -1,5 +1,5 @@
 from fastapi.testclient import TestClient
-from main import app
+from beauty_salon.backend.main import app
 from datetime import datetime, timedelta
 
 client = TestClient(app)

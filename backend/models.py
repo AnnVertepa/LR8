@@ -1,5 +1,5 @@
 from sqlalchemy import Column, Integer, String, DateTime, Text
-from database import Base
+from beauty_salon.backend.database import Base
 
 
 class Appointment(Base):
